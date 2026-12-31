@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trivia Lanches Avaré — Vídeos de propaganda</title>
+<style>body{margin:0;font-family:Arial,sans-serif;background:#2b0505;color:#fff;text-align:center}
+header{padding:22px 14px 8px}h1{margin:0;font-size:26px;color:#ffd640}p{color:#ffe3d6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;padding:16px;max-width:1100px;margin:auto}
+.card{background:#4a0d0d;border-radius:16px;padding:12px}video{width:100%;border-radius:12px;background:#000}
+h2{font-size:17px;margin:10px 0 4px}footer{padding:10px 14px 28px;color:#ffe3d6;font-size:15px}</style></head><body>
+<header><h1>TRIVIA LANCHES — AVARÉ</h1><p>Vídeos de propaganda para analisar — toque em cada vídeo e veja com som 🔊</p></header>
+<div class="grid" id="g"></div>
+<footer>Rua Loja Maçônica Nazaret, 233 — Jardim Brabância, Avaré/SP<br>WhatsApp (14) 99819-9473<br><br>Produzido por Vanderlei Apps</footer>
+<script>
+const v=[["01-everest","1. Lanche Everest"],["02-batata-recheada","2. Batata recheada 500g"],["03-lanche-camadas","3. Lanche bem recheado"],["04-hot-dog","4. Hot dogs da Trivia"],["05-lanche-bebida","5. Lanche e bebida gelada"],["06-lanche-recheado","6. X-Bacon e muito mais"],["07-trufa-leite-ninho","7. Trufa de Leite Ninho"],["08-trufa-morango","8. Trufas da Maria"],["09-bebida-gelada","9. Bebida bem gelada"],["10-mini-bombons","10. Mini bombons crocantes"]];
+document.getElementById('g').innerHTML=v.map(x=>`<div class="card"><video controls playsinline preload="metadata" src="${x[0]}-AMOSTRA.mp4"></video><h2>${x[1]}</h2></div>`).join('');
+document.addEventListener('contextmenu',e=>{if(e.target.tagName==='VIDEO')e.preventDefault()});
+</script></body></html>
